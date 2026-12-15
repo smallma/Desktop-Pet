@@ -1,0 +1,22 @@
+# Deny new files by default. Review additions before granting exceptions.
+*
+!/.gitignore
+!/README.md
+!/install.md
+!/docs/
+!/docs/architecture.md
+!/Sources/
+!/Sources/*.swift
+!/scripts/
+!/scripts/build.sh
+!/scripts/install.py
+!/scripts/collect_news.py
+!/scripts/bridge.py
+!/scripts/schedule.py
+!/scripts/audit.py
+!/assets/
+!/assets/skins/
+!/assets/skins/cat/
+!/assets/skins/cat/pet-atlas.json
+!/assets/skins/cat/pet-atlas.png
+!/assets/skins/cat/thumbnail.png
