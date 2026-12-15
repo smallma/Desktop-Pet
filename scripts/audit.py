@@ -18,6 +18,7 @@ ASSETS = {
     "assets/skins/cat/pet-atlas.json": "b846913a8a7c713e95a756be97e191b585a3115662dc6692482c7264dea37945",
     "assets/skins/cat/pet-atlas.png": "9cd13c55c6fd36ab2f902d5cff608b58d6dba22c7cdec368db0942c6030796ff",
     "assets/skins/cat/thumbnail.png": "e4c85b698e127f74b01b79036ba7211ad4dcd63f7bc6cef3136c553b54c343be",
+    "docs/images/lucky-cat-banner.png": "4d2b4f8f0322ed1262ec3d7570299485cfffeed2df1e90c46990ca249327fcad",
 }
 FILES = {f"Sources/{name}.swift" for name in SWIFT.split()} | set(ASSETS)
 FILES.update([".gitignore", "README.md", "install.md", "docs/architecture.md", "scripts/build.sh",
